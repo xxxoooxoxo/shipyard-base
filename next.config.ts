@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
   // socket the page never hydrates.
   allowedDevOrigins: ["*.vercel.run"],
   devIndicators: false,
+  experimental: {
+    agentUpgrade: false,
+  },
   turbopack: {
     root: path.join(__dirname),
   },
